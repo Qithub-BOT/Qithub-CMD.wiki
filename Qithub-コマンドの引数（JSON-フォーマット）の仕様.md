@@ -50,19 +50,19 @@ Qithub コマンドを作成／設計するうえで大事なのは、基本的�
 
 PHP の場合のデコードサンプル。
 
-```
+```sample.php
 <?php
 
 $data_encode = $argv(1); // 第１引数取得
 $data_decode = urldecode($data_encode); // URLデコード
-$data_array  = json_decode($data_decode,JSON_OBJECT_AS_ARRAY); // JSON を配列にデコード
+$data_array  = json_decode($data_decode,JSON_OBJECT_AS_ARRAY); // JSON を PHP 配列にデコード
 
 print_r($data_array);
 ```
 
-`$data_array`のは以下のようになります。
+`$data_array`の中身は以下のようになります。
 
-```
+```result.php
 Array
 (
     [name_cmd] => dice-roll
