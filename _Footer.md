@@ -1,0 +1,1 @@
+[[ホーム](https://github.com/Qithub-BOT/Qithub-CMD/wiki)]
