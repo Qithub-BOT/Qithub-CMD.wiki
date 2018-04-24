@@ -32,7 +32,11 @@ Qithub のコマンドは CC-BY-SA であるため、気兼ねなく自身のコ
 }
 ```
 
-### スクリプトの引数で受け取る内容（Qithub デコード済み）
+### スクリプトが引数で受け取る内容（Qithubエンコード・データ）
+
+> %7B%22name_script%22%3A%22YourScript%22%2C%22args%22%3A%22xxxxxx%22%2C%22roll-dice-1%22%3A%228%22%2C%22roll-dice-2%22%3A%2213%22%7D
+
+### URL デコード済みの JSON データ
 
 ```
 {
