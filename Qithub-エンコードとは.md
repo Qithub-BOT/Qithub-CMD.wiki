@@ -12,14 +12,8 @@ Qithub では、このエンコード方式でコマンド間のデータの送�
 
 ```sample.json
 {
-    "name_app": "Hello World",
-    "authors": [
-        "KEINOS",
-        "hidao80"
-    ],
-    "default": {
-        "lang_program": "php"
-    }
+    "name_cmd": "roll-dice",
+    "args_cmd": "3d6"
 }
 ```
 
@@ -27,7 +21,7 @@ Qithub では、このエンコード方式でコマンド間のデータの送�
 
 以下の文字列が、コマンドの第１引数に渡されます。
 
-> %7B%22name_app%22%3A%22Hello+World%22%2C%22authors%22%3A%5B%22KEINOS%22%2C%22hidao80%22%5D%2C%22default%22%3A%7B%22lang_program%22%3A%22php%22%7D%7D
+> %7B%22name_cmd%22%3A%22roll-dice%22%2C%22args_cmd%22%3A%223d6%22%7D
 
 ### サンプル・プログラム
 
