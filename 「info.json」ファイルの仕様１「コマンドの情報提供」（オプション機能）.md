@@ -19,7 +19,7 @@
 }
 ```
 
-下記記述の場合 `@qithub:YourCommand --help`トゥートをすると「This is my first command.」が返信トゥートされます。
+他にも、下記のような JSON ファイルの場合 `@qithub:YourCommand --help` とトゥートすると「This is my first command.」が返信トゥートされます。
 
 ```info.json
 {
