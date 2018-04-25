@@ -50,4 +50,4 @@ Qithub エンコードとデコードを行うサンプル・プログラムは�
 
 ---
 
-▶︎ 「[Qithub コマンドの引数パラメーター](https://github.com/Qithub-BOT/Qithub-CMD/wiki/Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E5%BC%95%E6%95%B0%EF%BC%88JSON-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%EF%BC%89%E3%81%AE%E4%BB%95%E6%A7%98)]」
+▶︎ 次項「[Qithub コマンドの引数パラメーター](https://github.com/Qithub-BOT/Qithub-CMD/wiki/Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E5%BC%95%E6%95%B0%EF%BC%88JSON-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88%EF%BC%89%E3%81%AE%E4%BB%95%E6%A7%98)」
