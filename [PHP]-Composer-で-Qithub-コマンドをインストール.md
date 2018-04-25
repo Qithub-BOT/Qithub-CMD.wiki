@@ -11,6 +11,7 @@ Qithub-CMDのリポジトリをクローンや wget などでダウンロード�
 1. `$ composer --version` で composer が利用できることを確認します。
     - [`composer.phar` をダウンロード](https://getcomposer.org/download/)して `$ /PATH/TO/composer.phar --version` としても結構です。
 2. 自分のアプリケーションの`composer.json`に以下を追記します。
+
     ```
     {
         "repositories": [
