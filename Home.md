@@ -12,4 +12,5 @@
         - [仕様２-２「他コマンドの実行リクエスト」](%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BB%95%E6%A7%98%EF%BC%92%E3%83%BC%EF%BC%92%E3%80%8C%E4%BB%96%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E5%AE%9F%E8%A1%8C%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%80%8D)
 
 - 開発TIPS
+    - [同一コマンドを別のプログラム言語で開発する](https://github.com/Qithub-BOT/Qithub-CMD/wiki/%E5%90%8C%E4%B8%80%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E5%88%A5%E3%81%AE%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E8%A8%80%E8%AA%9E%E3%81%A7%E9%96%8B%E7%99%BA%E3%81%99%E3%82%8B)（デフォルトのプログラム言語指定）
     - [[PHP] Composer で Qithub コマンド群をインストールする](https://github.com/Qithub-BOT/Qithub-CMD/wiki/%5BPHP%5D-Composer-%E3%81%A7-Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
