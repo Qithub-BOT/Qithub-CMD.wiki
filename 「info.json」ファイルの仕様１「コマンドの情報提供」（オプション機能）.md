@@ -29,7 +29,7 @@
 
 `--version` や `--help` に限らず、オリジナルのオプションも指定できます。
 
-下記記述の場合 `@qithub:YourCommand --foo`トゥートをすると「Bar.」が返信トゥートされます。
+下記の場合は `@qithub:YourCommand --foo` とトゥートすると「Bar.」が返信トゥートされます。
 
 ```info.json
 {
