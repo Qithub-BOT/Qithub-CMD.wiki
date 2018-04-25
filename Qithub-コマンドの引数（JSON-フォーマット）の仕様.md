@@ -20,7 +20,7 @@ Qithub コマンドは、Qithub エンコードされたデータ（URL エン�
 
 各々のコマンドは第１引数で受け取った Qithub エンコード・データをデコードし、`args_cmd` キーの値の内容を元にコマンドの処理を実行します。
 
-処理結果の返り値/戻り値は「[Qithub コマンドの返り値](https://github.com/Qithub-BOT/Qithub-CMD/wiki/Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E8%BF%94%E3%82%8A%E5%80%A4%EF%BC%88%E5%87%BA%E5%8A%9B%EF%BC%89)」をご覧ください。
+処理結果の返り値／戻り値は「[Qithub コマンドの返り値](https://github.com/Qithub-BOT/Qithub-CMD/wiki/Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E8%BF%94%E3%82%8A%E5%80%A4%EF%BC%88%E5%87%BA%E5%8A%9B%EF%BC%89)」をご覧ください。
 
 ## 引数の考え方（主な流れ）
 
