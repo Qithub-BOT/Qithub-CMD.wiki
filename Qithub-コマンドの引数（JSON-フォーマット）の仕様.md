@@ -85,4 +85,8 @@ Array
 
 この `info.json` ファイルを設置することで、より高度なコマンドを作ることができます。
 
-詳しくは次項の『[`info.json` の仕様](https://github.com/Qithub-BOT/Qithub-CMD/wiki/%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)』をご覧ください。
+詳しくは『[`info.json` の仕様](https://github.com/Qithub-BOT/Qithub-CMD/wiki/%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)』をご覧ください。
+
+---
+
+▶︎ 次項『[Qithub コマンドの返り値（出力）](https://github.com/Qithub-BOT/Qithub-CMD/wiki/Qithub-%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E3%81%AE%E8%BF%94%E3%82%8A%E5%80%A4%EF%BC%88%E5%87%BA%E5%8A%9B%EF%BC%89)』
