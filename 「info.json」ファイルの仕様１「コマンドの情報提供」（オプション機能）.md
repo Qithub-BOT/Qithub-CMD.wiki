@@ -1,10 +1,10 @@
-本項では、`info.json` ファイルを設置した高度なコマンド作成方法のうち「コマンド側からの情報提供」について記載しています。
+本項では、`info.json` ファイルを設置した高度なコマンド作成方法のうち **「コマンド側からの情報提供」について記載しています**。
 
 ## コマンドの情報を提供する
 
-[「`info.json`」ファイル](Qithub-CMD/wiki/%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)の簡単な利用例として、バージョン情報やヘルプといった「オプション」の提供があります。
+[「`info.json`」ファイル](Qithub-CMD/wiki/%E3%80%8Cinfo.json%E3%80%8D%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)の簡単な利用例として、「オプション」によるバージョン情報やヘルプの提供があります。
 
-ここで言う「オプション」とは「`@qithub:YourCommand --version`」の「`--version`」オプションなどを指します。
+ここで言う「オプション」とは「`@qithub:YourCommand --version`」などの「`--version`」部分を指します。
 
 これは「`info.json`」の第１レベル（JSON 配列の第１階層）のキー名がオプション名と同等になります。（「`--<キー名>`」）
 
@@ -19,7 +19,7 @@
 }
 ```
 
-他にも、下記のような JSON ファイルの場合 `@qithub:YourCommand --help` とトゥートすると「This is my first command.」が返信トゥートされます。
+他にも、下記のような JSON ファイルの場合 `@qithub:YourCommand --help` とトゥートすると「`This is my first command.`」が返信トゥートされます。
 
 ```info.json
 {
@@ -29,7 +29,7 @@
 
 `--version` や `--help` に限らず、オリジナルのオプションも指定できます。
 
-下記の場合は `@qithub:YourCommand --foo` とトゥートすると「Bar.」が返信トゥートされます。
+下記の場合は `@qithub:YourCommand --foo` とトゥートすると「`Bar.`」が返信トゥートされます。
 
 ```info.json
 {
